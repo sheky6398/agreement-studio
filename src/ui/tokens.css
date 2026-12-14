@@ -1,0 +1,91 @@
+/* Agreement Studio Design System Tokens (SPEC Section 6) */
+
+:root {
+  /* Core brand & semantic palette */
+  --color-primary: #1F4FD8;
+  --color-primary-hover: #1942B8;
+  --color-primary-active: #15379C;
+  --color-primary-soft: #EAF0FF;
+
+  --color-success: #10A36A;
+  --color-success-hover: #0D8C5B;
+  --color-success-soft: #E6F6EE;
+  --color-success-text: #0B7048;
+
+  --color-whatsapp: #1FAE5B;
+  --color-whatsapp-hover: #1A974E;
+
+  --color-warning: #FFB020;
+  --color-warning-soft: #FFF5E0;
+  --color-warning-text: #8A5A00;
+
+  --color-danger: #D32F2F;
+  --color-danger-hover: #B72626;
+  --color-danger-soft: #FDECEC;
+
+  /* Document annotation highlights */
+  --color-highlight-changed: #FFE27A;
+  --color-highlight-added: #DCF7E8;
+  --color-field-underline: #4C7CF0;
+
+  /* Neutral surfaces & ink */
+  --color-bg: #F4F6FB;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F8F9FD;
+  --color-border: #E6E9F2;
+  --color-border-strong: #CDD4E6;
+  --color-text: #151B2E;
+  --color-text-secondary: #6A7390;
+  --color-preview-bg: #4B5163;
+
+  /* Typography */
+  --font-ui: 'Noto Sans', 'Noto Sans Devanagari', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-doc: 'Noto Sans Devanagari', 'Noto Sans', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-body: 14px;
+  --text-title: 16px;
+  --text-heading: 22px;
+  --text-doc: 13.5px;
+  --leading-doc: 1.7;
+
+  /* 4px spacing grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii & control geometry */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-button: 14px;
+  --radius-card: 16px;
+  --radius-sheet: 20px;
+  --radius-pill: 999px;
+
+  --tap-min: 44px;
+  --btn-height-md: 48px;
+  --btn-height-sm: 44px;
+  --app-max-width: 560px;
+  --bottom-nav-height: max(84px, calc(60px + env(safe-area-inset-bottom, 0px)));
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(21, 27, 46, 0.04);
+  --shadow-sm: 0 2px 8px rgba(21, 27, 46, 0.06);
+  --shadow-sheet: 0 -10px 32px rgba(21, 27, 46, 0.14);
+  --shadow-modal: 0 16px 48px rgba(21, 27, 46, 0.18);
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layering */
+  --z-sticky: 20;
+  --z-nav: 30;
+  --z-toast: 60;
+}

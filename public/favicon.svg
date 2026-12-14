@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="as-bg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3567F5" />
+      <stop offset="55%" stop-color="#1F4FD8" />
+      <stop offset="100%" stop-color="#153AA8" />
+    </linearGradient>
+    <filter id="as-shadow" x="104" y="76" width="304" height="364" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B2266" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#as-bg)" />
+
+  <g filter="url(#as-shadow)">
+    <path
+      d="M156 96C140.536 96 128 108.536 128 124V388C128 403.464 140.536 416 156 416H348C363.464 416 376 403.464 376 388V172L300 96H156Z"
+      fill="#FFFFFF"
+    />
+    <path
+      d="M300 96V148C300 161.255 310.745 172 324 172H376L300 96Z"
+      fill="#D7E3FF"
+    />
+  </g>
+
+  <rect x="168" y="168" width="96" height="16" rx="8" fill="#B8CBFA" />
+  <rect x="168" y="212" width="168" height="14" rx="7" fill="#DCE6FC" />
+  <rect x="168" y="246" width="168" height="14" rx="7" fill="#DCE6FC" />
+  <rect x="168" y="280" width="118" height="14" rx="7" fill="#DCE6FC" />
+  <rect x="168" y="330" width="84" height="14" rx="7" fill="#B8CBFA" />
+
+  <circle cx="360" cy="356" r="82" fill="#FFFFFF" />
+  <circle cx="360" cy="356" r="70" fill="#10A36A" />
+  <path
+    d="M326 358L349 381L396 333"
+    stroke="#FFFFFF"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

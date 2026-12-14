@@ -1,0 +1,193 @@
+/* Global base rules, mobile-first shell, accessibility, and motion */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Native <dialog> modal scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(21, 27, 46, 0.48);
+  backdrop-filter: blur(2px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* App shell centered up to 560px, edge-to-edge on phones */
+.as-app-shell {
+  width: 100%;
+  max-width: var(--app-max-width);
+  min-width: 0;
+  margin-inline: auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--color-bg);
+  overflow-x: clip;
+}
+
+.as-page {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-4) var(--space-4) calc(var(--bottom-nav-height) + var(--space-6));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.as-page--no-nav {
+  padding-bottom: calc(var(--space-6) + env(safe-area-inset-bottom, 0px));
+}
+
+/* Typography helpers */
+.as-heading {
+  margin: 0;
+  font-size: var(--text-heading);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--color-text);
+}
+
+.as-title {
+  margin: 0;
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-text);
+}
+
+.as-muted {
+  color: var(--color-text-secondary);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Document text & field annotation helpers */
+.as-doc-text {
+  font-family: var(--font-doc);
+  font-size: var(--text-doc);
+  line-height: var(--leading-doc);
+  text-align: justify;
+  font-feature-settings: "kern" 1, "liga" 1;
+  overflow-wrap: break-word;
+}
+
+.as-field-underlined {
+  border-bottom: 1.6px dashed var(--color-field-underline);
+  border-radius: 2px;
+  padding-inline: 1px;
+}
+
+.as-field-blank {
+  color: var(--color-primary);
+  background-color: var(--color-primary-soft);
+  border-radius: 4px;
+  padding-inline: 4px;
+  margin-inline: 2px;
+}
+
+.as-highlight-changed {
+  background-color: var(--color-highlight-changed);
+  border-radius: 3px;
+  padding-inline: 2px;
+}
+
+.as-highlight-added {
+  background-color: var(--color-highlight-added);
+  border-radius: 3px;
+  padding-inline: 2px;
+}
+
+.as-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
